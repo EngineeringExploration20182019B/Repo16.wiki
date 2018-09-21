@@ -9,7 +9,7 @@ Welcome to the Repo16 wiki!
  |01|How much can the client pay for the machine?|The client can pay around 3500 to 4000 rupees|O|
 |02|Should the machine be portable?|The machine should be  portable .|O|
 |03|Should the machine be easy to operate?|The machine must be user friendly.|O|
-|04|What should be the paint storage capacity of the machine?|The machine must store around a liter of paint|O|
+|04|What should be the paint storage capacity of the machine?|The machine must store around a liter of paint|C|
 |05|On which kinds of surface the  machine should be used to    paint?|The machine must be used  to paint on smooth surfaces.|C|
 |06|What kind of painting material should be used?|Painting materials like markers ,inks, spray guns , paint brush etc.|C|
 |07|What should be the space occupied by the machine?|It should be compact and the dimensions of the machine around 35 x 20 x 24 cms.|C|
@@ -49,15 +49,17 @@ Welcome to the Repo16 wiki!
 
 **CONSTRAINTS:**
 
-1.The machine should be able to paint on smooth surfaces.
+1.The machine should store around one litre of paint.
 
-2.The machine must be compact in size having dimensions around 30 x 20 x 24cms
+2.The machine should be able to paint on smooth surfaces.
 
-3.The machine must be easy to maintain.
+3.The machine must be compact in size having dimensions around 30 x 20 x 24cms
+
+4.The machine must be easy to maintain.
 
 **Problem definition version1.2**
 
-“DESIGN A WALL ARTIST ROBOT WHICH SHOULD BE PORTABLE, USER FRIENDLY AND COST AROUND 3500 T0 4000 RUPEES”.THE ROBOT MUST BE EASY TO MAINTAIN, COMPACT IN SIZE   WITH THE DIMENSIONS OF 35 X 20 X 24cms.THE MACHINE MUST  PAINT ON SMOOTH SURFACES.
+“DESIGN A WALL ARTIST ROBOT WHICH SHOULD BE PORTABLE, USER FRIENDLY AND COST AROUND 3500 T0 4000 RUPEES”.THE ROBOT MUST STORE AROUND ONE LITRE OF PAINT,IT SHOULD BE EASY TO MAINTAIN, COMPACT IN SIZE   WITH THE DIMENSIONS OF 35 X 20 X 25cms.THE MACHINE MUST  PAINT ON SMOOTH SURFACES.
 
 **ESTABLISHING FUNCTIONS:**
 
@@ -65,12 +67,10 @@ Welcome to the Repo16 wiki!
 
 2. It must display the colour to be used.
 
-3. It must refill the painting material automatically.
+3.The paint refilling process should be manual
 
-4. It must indicate the end of process.
-
-5. It should indicate the paint available on the paint meter.
+4. It should indicate the paint available on the paint meter.
 
 **Problem definition version1.3**
 
-“DESIGN A WALL ARTIST ROBOT WHICH SHOULD BE PORTABLE, USER FRIENDLY AND IT SHOULD COST AROUND 3500 TO 4000 RUPEES ”.IT MUST PERFORM PLAIN PAINTING ,IT MUST DISPLAY THE COLOUR TO BE USED FOR PAINTING, WITH AUTOMATIC REFILLING OF PAINTING MATERIAL ,IT SHOULD INDICATE THE AVAIBAITY OF PAINT ON PAINT METER AND IT SHOULD INDICATE THE END OF PROCESS . THE ROBOT MUST BE EASY TO MAINTAIN, COMPACT IN SIZE WITH DIMENSIONS AROUND 35cms X 20cms X24cms AND MUST   PAINT ON SMOOTH SURFACES.
+“DESIGN A WALL ARTIST ROBOT WHICH SHOULD BE PORTABLE, USER FRIENDLY AND IT SHOULD COST AROUND 3500 TO 4000 RUPEES ”.IT MUST PERFORM PLAIN PAINTING ,IT MUST DISPLAY THE COLOUR TO BE USED FOR PAINTING, WITH MANUAL REFILLING OF PAINTING MATERIAL WHEN NECESSARY,IT SHOULD INDICATE THE AVAIBAITY OF PAINT ON PAINT METER. THE ROBOT MUST BE EASY TO MAINTAIN,IT MUST STORE AROUND ONE LITRE OF PAINT ,COMPACT IN SIZE WITH DIMENSIONS AROUND 35cms X 20cms X24cms AND MUST   PAINT ON SMOOTH SURFACES.
