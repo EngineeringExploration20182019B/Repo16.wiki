@@ -15,10 +15,9 @@ Welcome to the Repo16 wiki!
 |07|What should be the space occupied by the machine?|It should be compact and the dimensions of the machine around 35 x 20 x 24 cms.|C|
 |08|Should the machine be easy to maintain?|It should be low maintenance.|C|
 |09|Should the machine perform plane painting or pattern painting|The machine should perform plane painting.|F|
-|10|Should the machine have any kind of  indicator for the completion of process?|The machine must  indicate completion of process by any sound.|F|
-|11|what information regarding the painting  should the machine display ?|The machine should display the colour used  before the painting process.|F|
-|12|Should the refilling of painting material be automatic or manual|The refilling of paint must be automatic|F|
-|13|How should the machine display remaining paint?|The machine should display the available paint on paint meter|F|
+|10|what information regarding the painting  should the machine display ?|The machine should display the colour used  before the painting process.|F|
+|11|Should the refilling of painting material be automatic or manual|The refilling of paint should be done manually|F|
+|12|How should the machine display remaining paint?|The machine should display the available paint on paint meter|F|
 
 |SL.NO|OBSERVATION|
 |----|------------|
