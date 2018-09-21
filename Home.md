@@ -6,7 +6,7 @@ Welcome to the Repo16 wiki!
 
  |SL.NO|QUESTION|ANSWER|O\C\F|
  |-----|--------|------|-----|
- |01|How much can the client pay for the machine?|The client can pay around 3500 to 4000 rupees|O|
+ |01|How much can the client pay for the machine?|The client can pay around 3500 to 4000 rupees|C|
 |02|Should the machine be portable?|The machine should be  portable .|O|
 |03|Should the machine be easy to operate?|The machine must be user friendly.|O|
 |04|What should be the paint storage capacity of the machine?|The machine must store around a liter of paint|O|
