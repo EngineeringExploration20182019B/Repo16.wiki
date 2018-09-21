@@ -67,7 +67,7 @@ Welcome to the Repo16 wiki!
 
 2. It must display the colour to be used.
 
-3.The paint refilling process should be manual
+3. The paint refilling process should be manual
 
 4. It should indicate the paint available on the paint meter.
 
