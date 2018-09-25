@@ -26,8 +26,8 @@ Welcome to the Repo16 wiki!
 
 |OBJECTIVES|PORTABILITY|USER FRIENDLY|SCORE|
 |----------|-----------|-------------|-----|
-|Portability|1|*****|1|2|
-|User friendly|1|0|*****|1|
+|Portability|****|1|1|
+|User friendly|0|****|0|
 
 
  Rank the objectives in the increasing order of their priority
