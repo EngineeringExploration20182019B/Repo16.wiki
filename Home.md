@@ -6,7 +6,7 @@ Welcome to the Repo16 wiki!
 
  |SL.NO|QUESTION|ANSWER|O\C\F|
  |-----|--------|------|-----|
- |01|How much can the client pay for the machine?|The client can pay around 3500 to 4000 rupees|O|
+ |01|How much can the client pay for the machine?|The client can pay around 3500 to 4000 rupees|C|
 |02|Should the machine be portable?|The machine should be  portable .|O|
 |03|Should the machine be easy to operate?|The machine must be user friendly.|O|
 |04|What should be the paint storage capacity of the machine?|The machine must store around a liter of paint|C|
@@ -21,13 +21,11 @@ Welcome to the Repo16 wiki!
 
 |SL.NO|OBSERVATION|
 |----|------------|
-|01|Cost efficiency|
-|02|user friendly|
-|03|Portabiltiy|
+|01|user friendly|
+|02|Portabiltiy|
 
-|OBJECTIVES|COST EFFICIENCY|PORTABILITY|USER FRIENDLY|SCORE|
-|----------|---------------|-------------|----------|-----|
-|Cost efficiency|*****|0|0|0|
+|OBJECTIVES|PORTABILITY|USER FRIENDLY|SCORE|
+|----------|-----------|-------------|-----|
 |Portability|1|*****|1|2|
 |User friendly|1|0|*****|1|
 
@@ -38,7 +36,6 @@ Welcome to the Repo16 wiki!
 
  2.user friendly
 
- 3.cost efficiency
 
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows** 
 
