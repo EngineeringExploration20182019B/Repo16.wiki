@@ -17,11 +17,12 @@ User case 5           Wall decor | 1)Motor runs.   2)mechanic arms move.   3)pai
 
 Task 2.4: List the inputs, output of the system and represent black box model
 
-INPUT | OUTPUT
--- | --
-1.   ELECTRIC ENERGY | 1.  MECHANICAL COMPONENTS
-2.   PAINTING MATERIAL | 2.  APPLY PAINT ON WALL
-3. | 3.  PAINT REMAIN INFORMATION
+|Task |                             INPUT | OUTPUT
+|-- | -- | -- |
+|1.|   ELECTRIC ENERGY | 1.  MECHANICAL COMPONENTS
+|2. |  PAINTING MATERIAL | 2.  APPLY PAINT ON WALL
+|3.|------ | 3.  PAINT REMAIN INFORMATION
+
 
 ![image](https://user-images.githubusercontent.com/42761563/49420218-66744200-f7b0-11e8-83dd-eef59afa7d35.png)
 
