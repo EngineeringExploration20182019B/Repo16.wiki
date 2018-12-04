@@ -74,5 +74,8 @@ Welcome to the Repo16 wiki!
 ![cir1](https://user-images.githubusercontent.com/42960935/49460845-54c68500-f818-11e8-9165-e5c308334681.PNG)
 ![img-20181204-wa0003](https://user-images.githubusercontent.com/42960935/49460868-627c0a80-f818-11e8-89ac-967af2de8280.jpg)
 ![screenshot 2](https://user-images.githubusercontent.com/42960935/49460895-732c8080-f818-11e8-9f1e-77cfb921dc61.png)
+![sprint 2](https://user-images.githubusercontent.com/42960935/49463234-f0a6bf80-f81d-11e8-9eaf-ffe40806caff.PNG)
+
+![circuit diagram 1](https://user-images.githubusercontent.com/42960935/49463436-614ddc00-f81e-11e8-8d39-af7873258aeb.PNG)
 
 
