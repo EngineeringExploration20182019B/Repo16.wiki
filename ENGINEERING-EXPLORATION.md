@@ -1,4 +1,4 @@
-NEED STATEMENT
+### NEED STATEMENT
 
 # NEED STATEMENT
 #Apartment builder AB is looking for artist for wall painting. But, artist are rare to find and with few artist he may not be able to met the deadlines. he is looking for alternative (wall painting robot)
@@ -37,7 +37,10 @@ NEED STATEMENT
 
  2.user friendly
 
-Abstract
+
+
+
+### Abstract
 
 A Machine that performs pattern painting(On smooth surface ).It is operated using a Blue-tooth application.
 The function of the painting machine is pattern painting on smooth surface and dipping for paint.
@@ -51,7 +54,10 @@ Under the testing process, the effectiveness of the machine is tested the produc
 We can use different colors for the same function to get attractive painting on the wall as per our requirement.
 
 
-Gathering Pertinent Information
+
+
+
+### Gathering Pertinent Information
 # Gathering Pertinent Information 
 ## Sources
 YouTube Videos, Journals, Patents, Books, internet and some online sites.
@@ -190,7 +196,7 @@ Webpage’s
 
 
 
-Problem definition
+### Problem definition
 **Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows** 
 
 **Problem definition version1.1**
@@ -225,8 +231,9 @@ Problem definition
 
 
 
-Concept generation along with
-Task 2.1:For the choosen need statement, write the problem definition
+
+### Concept generation along with
+Task 2.1:For the given need statement, write the problem definition
 ![image](https://user-images.githubusercontent.com/42761563/49420122-f9f94300-f7af-11e8-9e5e-085a39d9b378.png)
 
 Task 2.2: Write Use case diagram to represent the above system.
@@ -270,10 +277,7 @@ PANIT FILLING ITEMS | tubes | Vacuum pump | pump | Container to container
 DATA DISPLAY | Led display | Color led display | Needle meter | Analog bar display
 
 
-
-Concept Selection 
-
-
+### Concept Selection 
 Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
 
 Concept 1
@@ -286,13 +290,16 @@ Concept 3
 ![image](https://user-images.githubusercontent.com/42761563/49491501-6b9dc380-f87a-11e8-94ff-50446bcb0a18.png)
 
 
-Product Architecture
+### Product Architecture
 ![image](https://user-images.githubusercontent.com/42761563/49494025-4746e480-f884-11e8-986b-abeabceb8cc9.png)
 ![image](https://user-images.githubusercontent.com/42761563/49494067-5cbc0e80-f884-11e8-95d6-368391862c5a.png)
 ![image](https://user-images.githubusercontent.com/42761563/49494080-66457680-f884-11e8-89dd-2696fa0cdb6e.png)
 
 
-Sprint 1
+
+
+### Sprint 1
+
 Flowchart
 
 ![Flowchart](https://user-images.githubusercontent.com/42960935/49460822-4710ff80-f818-11e8-8234-4fd9d269773c.PNG)
@@ -315,5 +322,170 @@ At the end of sprint 1,we were expecting the DC motor to rotate clockwise and an
 Test Results
 
 During the testing phase we wanted to see if the links and wheels were working properly as programmed.The results were as as expected the links did function properly and the wheels worked equally well.
+
+### SPRINT 2
+Flowchart
+
+![sprint 2](https://user-images.githubusercontent.com/42960935/49463234-f0a6bf80-f81d-11e8-9eaf-ffe40806caff.PNG)
+
+Circuit Diagram
+
+![circuit diagram 1](https://user-images.githubusercontent.com/42960935/49463436-614ddc00-f81e-11e8-8d39-af7873258aeb.PNG)
+
+Test Plan
+
+At the end of sprint 2 we had expected the the brush to dip into the container with the help of servo motor and control the bot using an android app constructed by MIT by using a Bluetooth module as a receiver in the bot.
+
+Test Result
+
+The brush was able to dip into the controller by making the servo motor rotate 90 degrees and we were able to control the bot using the android application made from MIT and the Bluetooth module was able to receive signals from the smartphone. 
+
+Arduino Code
+ 
+#include <Servo.h>
+Servo myservo;  // create servo object to control a servo
+// twelve servo objects can be created on most boards
+
+int pos = 0;    // variable to store the servo position
+
+void setup() {
+ Serial.begin(9600);
+ myservo.attach(9);
+ pinMode(13,OUTPUT);
+ pinMode(5,OUTPUT);
+ pinMode(6,OUTPUT);
+ pinMode(10,OUTPUT);
+ pinMode(11,OUTPUT);
+ pinMode(12,OUTPUT);
+ pinMode(13,OUTPUT);
+ // attaches the servo on pin 9 to the servo object
+}
+
+  void loop() {
+  int data;
+  data=Serial.read();
+  
+  if(data=='1')
+  {
+    digitalWrite(10,HIGH);
+    digitalWrite(11,LOW);
+    digitalWrite(12,HIGH);
+    digitalWrite(13,LOW);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+   }
+   if(data=='2')
+  {
+    digitalWrite(5,LOW);
+    digitalWrite(6,LOW);
+      digitalWrite(10,LOW);
+    digitalWrite(11,LOW);
+    digitalWrite(12,LOW);
+    digitalWrite(13,LOW);
+    
+  }
+  
+  if(data=='3')
+  {for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees
+    // in steps of 1 degree
+    myservo.write(pos);  
+    delay(15);
+
+    // tell servo to go to position in variable 'pos'
+    // waits 15ms for the servo to reach the position
+  }
+  else if(data=='4')
+  {
+  for (pos = 90; pos >= 0; pos -= 1)  // goes from 90 degrees to 0 degrees
+    myservo.write(pos);              // tell servo to go to position in variable 'pos'
+      delay(15); 
+           digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    delay(1000);
+    
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    delay(1000);
+      digitalWrite(5,LOW);
+    digitalWrite(6,LOW);
+      // waits 15ms for the servo to reach the position
+  }
+   if(data=='5')
+  {
+    digitalWrite(10,HIGH);
+    digitalWrite(11,LOW);
+    digitalWrite(12,HIGH);
+    digitalWrite(13,LOW);
+  }
+  else if(data=='6')
+  {
+    digitalWrite(10,LOW);
+    digitalWrite(11,LOW);
+    digitalWrite(12,LOW);
+    digitalWrite(13,LOW);
+  }
+  
+}
+
+
+
 
 
