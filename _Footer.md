@@ -6,7 +6,7 @@ YouTube Videos, Journals, Patents, Books, internet and some online sites.
 The existing solutions to the problem are
 
 ## SAN JOSE (KPIX 5)
-
+![image](https://user-images.githubusercontent.com/42761563/49492865-fe8d2c80-f87f-11e8-8960-79f3990e7b4a.png)
 ![](https://sanfrancisco.cbslocal.com/2018/05/08/robot-paints-two-story-mural-in-downtown-san-jose/)
                              
                                      Figure.1. San Jose[6]
@@ -17,13 +17,13 @@ It’s not so much painting, as it is printing, shooting paint from a computer c
 ## WALT
 
 ![](https://factordaily.com/endless-robotics-walt-robot-paint/)
-                           
+      ![image](https://user-images.githubusercontent.com/42761563/49492897-16fd4700-f880-11e8-9404-d5afd9328f88.png)                     
 				  Figure.2. Walt with its team [7]
 
 “A human painter can paint approximately 1,000 square feet in a day using a brush. Even though Walt can paint up to 30 times faster compared to humans, in real-world scenarios, it can complete around 15,000 to 18,000 square feet in a day, depending on the complexity of the interiors,” says Puneeth Bandikatla, CTO and co-founder of Endless Robotics.
 According to the team, Walt is currently is equipped to do only spray painting, but it can also be modified to support other systems like jet rollers. Walt is currently powered from a wall socket and the team is developing a battery powered base which should make it more mobile. Its modular construction enables it to be easily assembled and knocked down to transport it around. [7]
 ## MIST
-
+![image](https://user-images.githubusercontent.com/42761563/49492878-08af2b00-f880-11e8-99d5-d38790f003e4.png)
 ![](https://www.digitaltrends.com/home/mist-wall-paining-robot/)
 	          	 
 			              Figure 4 Mist Robots [9]
@@ -61,13 +61,13 @@ Paint sprayer and paint-To draw and paint on smooth surfaces.
 ### Manual painting with paint and brush
 
 ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Ftimeincsecure-a.akamaihd.net%2Frtmp_uds%2F507936866%2F201401%2F2704%2F507936866_3062551167001_How-To-Paint-a-Wall.jpg%3FpubId%3D507936866%26videoId%3D11527016001&imgrefurl=https%3A%2F%2Fwww.realsimple.com%2Fhome-organizing%2Fhome-improvement%2Fpainting%2Fpaint-wall&docid=RQsc6k2RS6Re1M&tbnid=pDi4_PD5Kx7GIM%3A&vet=10ahUKEwja16rgzaDdAhVMu48KHU67BjQQMwhWKBUwFQ..i&w=1269&h=720&bih=745&biw=1600&q=painting%20a%20wall%20using%20brush%20in%20india&ved=0ahUKEwja16rgzaDdAhVMu48KHU67BjQQMwhWKBUwFQ&iact=mrc&uact=8)
-                           
+                    ![image](https://user-images.githubusercontent.com/42761563/49492874-04830d80-f880-11e8-8f35-5f375723e52f.png)       
 			Fig 5 Manual painting with brush [10]
 If the client cannot afford a fully automated wall painting robot since it is expensive so he has to go the methods for manual painting. It is time consuming and it requires a lot of man power to do the task completely.
 Manual painting using paint sprayer
 
 ![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.kamdhenupaints.com%2Fblog%2Fwp-content%2Fuploads%2F2018%2F02%2FPAINTS-BLOG-IMAGE.jpg&imgrefurl=http%3A%2F%2Fwww.kamdhenupaints.com%2Fblog%2Fcategory%2Fwall-paints%2F&docid=Y0Sov92iTPxbpM&tbnid=L-36tcrQmYyHBM%3A&vet=10ahUKEwiE98TGzqDdAhUBPo8KHSVDCZYQMwgnKAAwAA..i&w=6016&h=4016&hl=en-IN&bih=745&biw=1600&q=spray%20gun%20for%20walls&ved=0ahUKEwiE98TGzqDdAhUBPo8KHSVDCZYQMwgnKAAwAA&iact=mrc&uact=8)
-                              
+   ![image](https://user-images.githubusercontent.com/42761563/49492887-12389300-f880-11e8-9e92-1c16bb9b3af2.png)                           
 		         Fig 6 Manual painting with paint sprayer [11]
 Spray painting is not a fully automated machine but it is affordable as compared to the fully automated wall painting robot. It saves a lot of time and man power as compared to manual paint and brush painting and does the work faster.
 
@@ -76,7 +76,7 @@ Spray painting is not a fully automated machine but it is affordable as compared
 ### Fully automated wall painting robot
 
 ![](https://www.google.com/imgres?imgurl=http%3A%2F%2F5.imimg.com%2Fdata5%2FIA%2FRV%2FMY-5020691%2Fpainting-robots-500x500.png&imgrefurl=http%3A%2F%2Fwww.spraytechnics.co.in%2Fpainting-robots.html&docid=LsXJV1Xz16hkyM&tbnid=IH2jYym2LsiFYM%3A&vet=10ahUKEwjeqIDszqDdAhWB6Y8KHesTB8AQMwgnKAAwAA..i&w=439&h=500&hl=en-IN&bih=745&biw=1600&q=Paint%20robot&ved=0ahUKEwjeqIDszqDdAhWB6Y8KHesTB8AQMwgnKAAwAA&iact=mrc&uact=8)
-                                            
+     ![image](https://user-images.githubusercontent.com/42761563/49492882-0d73df00-f880-11e8-8b11-e18096c89525.png)                    
 			      Fig 7 fully automated wall painting robot [12]
 If the client can afford this expensive robot then this robot can do its tasks in just a short time as compared to manual brush and spray painting this doesn’t require any man power as it is fully controlled by software.
 
