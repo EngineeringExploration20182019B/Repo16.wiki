@@ -43,6 +43,16 @@ DATA DISPLAY | Led display | Color led display | Needle meter | Analog bar displ
 
 
 
+Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+
+Concept 1
+![image](https://user-images.githubusercontent.com/42761563/49491373-e31f2300-f879-11e8-90d6-03867a95f127.png)
+
+Concept 2
+![image](https://user-images.githubusercontent.com/42761563/49491430-1c579300-f87a-11e8-943b-35231361be6f.png)
+
+Concept 3
+![image](https://user-images.githubusercontent.com/42761563/49491501-6b9dc380-f87a-11e8-94ff-50446bcb0a18.png)
 
 
 
