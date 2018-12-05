@@ -32,10 +32,10 @@ void setup() {
  pinMode(11,OUTPUT);
  pinMode(12,OUTPUT);
  pinMode(13,OUTPUT);
-    // attaches the servo on pin 9 to the servo object
+ // attaches the servo on pin 9 to the servo object
 }
 
-void loop() {
+  void loop() {
   int data;
   data=Serial.read();
   
@@ -124,7 +124,7 @@ void loop() {
     delay(15);
 
     // tell servo to go to position in variable 'pos'
-                        // waits 15ms for the servo to reach the position
+    // waits 15ms for the servo to reach the position
   }
   else if(data=='4')
   {
