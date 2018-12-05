@@ -15,8 +15,8 @@ Test Result
 The brush was able to dip into the controller by making the servo motor rotate 90 degrees and we were able to control the bot using the android application made from MIT and the Bluetooth module was able to receive signals from the smartphone. 
 
 Arduino Code
-
-  #include <Servo.h>
+ 
+#include <Servo.h>
 Servo myservo;  // create servo object to control a servo
 // twelve servo objects can be created on most boards
 
@@ -105,11 +105,6 @@ void loop() {
     digitalWrite(6,HIGH);
     delay(1000);
     
-   
-    
-
-    
-    
    }
    if(data=='2')
   {
@@ -163,4 +158,5 @@ void loop() {
   }
   
 }
+
 
